@@ -1,6 +1,6 @@
 # disc-email-skill
 
-A Claude skill for people who write their own emails first.
+A portable AI skill (`/disc-email`) for people who write their own emails first. Works in Claude Code, Claude.ai, ChatGPT, Gemini, Grok, or any other LLM.
 
 You brain-dump what you actually want to say. Then this skill tightens that draft for the person who will read it, based on their likely DISC communication style.
 
@@ -20,27 +20,51 @@ Your point stays yours. The email just gets shorter and easier for that person t
 
 DISC here means Dominance, Influence, Steadiness, and Conscientiousness. It is a practical communication lens, not a personality test you should treat as fact.
 
-## Install
+## Setup (works with any AI)
 
-For Claude Code, copy the skill into your project or user skills folder:
+### Claude Code (`/disc-email`)
 
-```bash
-mkdir -p .claude/skills/disc-email-tactics
-cp SKILL.md .claude/skills/disc-email-tactics/SKILL.md
-```
-
-Or put it in your personal skills folder:
+Copy `SKILL.md` into your personal skills folder so `/disc-email` is available everywhere:
 
 ```bash
-mkdir -p ~/.claude/skills/disc-email-tactics
-cp SKILL.md ~/.claude/skills/disc-email-tactics/SKILL.md
+mkdir -p ~/.claude/skills/disc-email
+cp SKILL.md ~/.claude/skills/disc-email/SKILL.md
 ```
 
-Then start a session and ask Claude to use the disc-email-tactics skill.
+Or install it inside a single project:
+
+```bash
+mkdir -p .claude/skills/disc-email
+cp SKILL.md .claude/skills/disc-email/SKILL.md
+```
+
+Then start a session and type `/disc-email` followed by your rough draft and recipient context.
+
+### Claude.ai (Projects)
+
+1. Open a new or existing Project in Claude.
+2. Paste the contents of `SKILL.md` into Project Instructions (or upload `SKILL.md` to Project Knowledge).
+3. Start a chat in that Project with `/disc-email`, your rough draft, and the recipient info.
+
+### ChatGPT (Projects or Custom GPT)
+
+1. Create a ChatGPT Project or a Custom GPT.
+2. Paste the contents of `SKILL.md` into the Project Instructions or Custom GPT Instructions.
+3. Send `/disc-email` with your rough draft and recipient info.
+
+### Gemini (Gems)
+
+1. Create a new Gem in Gemini.
+2. Paste the contents of `SKILL.md` into the Gem's Instructions and save it.
+3. Open that Gem whenever you want to tighten a draft.
+
+### Grok or any other LLM
+
+Paste the contents of `SKILL.md` into a Project's instructions, custom instructions, or the first message of a new chat. Then send your rough draft and recipient context.
 
 ## How to use it
 
-Paste two things:
+Paste two things after `/disc-email`:
 
 1. Your rough draft or brain-dump.
 2. Recipient context: a job title, pasted public LinkedIn headline, bio, or posts, or a known DISC assessment.
@@ -48,7 +72,7 @@ Paste two things:
 Example prompt:
 
 ```
-Use the disc-email-tactics skill.
+/disc-email
 
 My draft:
 hey, wanted to follow up on the portal thing. we can do the walkthrough next week if that works, or I can send a short writeup first. mainly want to know if they want to move forward on the reporting piece before we build more.
@@ -59,9 +83,9 @@ VP of Operations. Pasted headline: Operations leader focused on uptime, cost, an
 
 Paste public profile text yourself. This skill does not scrape LinkedIn.
 
-## Before and after
+## Before and after (all 4 DISC styles)
 
-Same messy brain-dump, two different readers.
+Same messy brain-dump, four different readers.
 
 Brain-dump:
 
@@ -69,7 +93,7 @@ Brain-dump:
 hey wanted to follow up on the portal thing. we can do the walkthrough next week if that works, or I can send a short writeup first. mainly want to know if they want to move forward on the reporting piece before we build more. also happy to jump on a call but don't want to waste their time.
 ```
 
-### High-D VP of Operations
+### High-D: VP of Operations
 
 Likely read: decides fast, wants the outcome and a clear choice, gets impatient with background.
 
@@ -81,7 +105,31 @@ Subject: Reporting piece, next step
 I want to confirm whether you want to move forward on the reporting piece before we build more. I can do a short walkthrough next week, or send a brief writeup first. Which do you prefer?
 ```
 
-### High-C Director of Engineering
+### High-I: VP of Partnerships
+
+Likely read: decides through relationships and momentum, responds best to warm and easy next steps.
+
+Draft:
+
+```
+Subject: Quick check-in on the portal
+
+Hope your week is going well. Before we keep building on the portal, I would love to get your take on whether you want to include the reporting piece. Happy to hop on a quick walkthrough next week, or I can send a short writeup first if that is easier. What sounds best to you?
+```
+
+### High-S: Operations Manager
+
+Likely read: decides carefully, values clarity and stability, dislikes sudden pressure.
+
+Draft:
+
+```
+Subject: Checking in on the reporting piece
+
+Just wanted to check in on the portal work so we stay aligned before building anything further. Whenever you have a moment, let me know if you want to move forward with the reporting piece. No rush at all, and I am happy to send a short writeup first or do a walkthrough next week when it fits your schedule.
+```
+
+### High-C: Director of Engineering
 
 Likely read: decides on specifics, wants to know what is being decided and what information they will get.
 
@@ -93,7 +141,7 @@ Subject: Reporting piece before more build work
 Before we build more, I need to know if you want to move forward on the reporting piece. I can walk through it next week, or send a short writeup first so you can review the details on your own. Which would be more useful?
 ```
 
-Same point. Different pace and emphasis. Both stay short, and both are drafts.
+Same point. Four different paces and tones. Every version stays short, sounds human, and stays a draft.
 
 ## Privacy and guardrails
 
