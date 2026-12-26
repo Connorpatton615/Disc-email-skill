@@ -150,6 +150,12 @@ Same point. Four different paces and tones. Every version stays short, sounds hu
 - No invented facts. If the brain-dump does not include a detail, the draft should not add one.
 - DISC reads are guesses unless you provide a known assessment.
 
+## About
+
+Built by Connor Patton ([@Connorpatton615](https://x.com/Connorpatton615)) in Nashville, TN.
+
+I share practical Applied AI workflows and small tools I actually use, and I am helping grow the Applied AI community in Nashville ahead of a local meetup in May 2027. If you try this skill, have an idea to improve it, or are building in Nashville, send me a DM on X at [@Connorpatton615](https://x.com/Connorpatton615).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

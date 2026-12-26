@@ -54,6 +54,18 @@ Rules for the rewrite:
 - Match the recipient's likely style using the cheat sheet below.
 - Output a draft only. Never send, schedule, or imply the email has been sent.
 
+## Personalize for your voice (optional)
+
+Before using this skill regularly, fill in the lines below with your own habits so drafts sound like you on the first pass. Leave anything blank if you do not care.
+
+- Typical greeting: (example: "Hey [Name]," or jump straight into the first line)
+- Typical sign-off: (example: "Best, Connor" or none if your email client adds a signature)
+- Words or phrases I never use: (example: "circle back", "touch base", "hope this finds you well", "synergy")
+- My natural tone: (example: "plain English, direct, like texting a business partner")
+- Anything else to keep in mind: (example: "keep emails under 5 sentences when possible")
+
+When these fields are filled in, follow them alongside the recipient's DISC style.
+
 ## Hard output rules
 
 - Shorter is always better. Aim for 3 to 6 crisp sentences unless the content truly needs more.
