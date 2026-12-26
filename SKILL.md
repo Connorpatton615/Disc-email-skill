@@ -1,9 +1,9 @@
 ---
-name: disc-email-tactics
-description: Read a recipient's likely DISC communication style from a job title, pasted public LinkedIn text, or a known DISC assessment, then tighten a rough email brain-dump into a short, human-sounding draft. Paste-in only. Drafts only. A person always reviews and sends.
+name: disc-email
+description: Read a recipient's likely DISC communication style from a job title, pasted public LinkedIn text, or a known DISC assessment, then tighten a rough email brain-dump into a short, human-sounding draft. Works in Claude Code (/disc-email), Claude.ai, ChatGPT, Gemini, Grok, or any LLM. Paste-in only. Drafts only. A person always reviews and sends.
 ---
 
-# DISC Email Tactics
+# DISC Email (`/disc-email`)
 
 Use this skill when someone has already written a rough email, or dumped their thoughts in messy sentences, and wants that draft cleaned up for a specific person.
 
@@ -64,7 +64,7 @@ Rules for the rewrite:
   - No random bolding inside the email
   - No weird bullet lists inside the email
   - No awkward indentation in the body
-  - No "Written by Claude" or other AI disclaimers
+  - No "Written by AI", "Written by Claude", or other AI disclaimers
   - No leftover follow-up prompts inside the email, like "Let me know if you want this shorter"
 - Write in plain, conversational English, like emailing a respected business partner.
 - Do not use corporate filler, hype, or slogan lines.
